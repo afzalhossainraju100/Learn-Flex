@@ -1,0 +1,113 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.ball{
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+.box2 .ball{
+    flex-direction: column;
+}
+.box3 .ball{
+    justify-content: space-around; ;
+    }
+.box4 .ball{
+    align-items: center;
+}
+.box5 .ball{
+    flex-wrap: wrap;
+    height: auto;
+}
+.ball1{
+    background-color: pink;
+    border-radius: 0;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.ball2{
+    background-color: rgb(136, 230, 144);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.ball3{
+    background-color: rgb(122, 215, 233);
+    border-radius: 0;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.ball4{
+    background-color: rgb(253, 246, 111);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.ball5{
+    background-color: rgb(240, 163, 99);
+    border-radius: 0;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+    padding: 0;
+}
+.ball6{
+    background-color: rgb(70, 8, 226);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.ball7{
+    background-color: rgb(212, 14, 146);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.ball8{
+    background-color: rgb(38, 232, 8);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px;
+}
+.property-box{
+    margin: 20px;
+    border: 2px solid rgb(0, 0, 0);
+    padding: 10px;
+    padding-bottom:100px;
+    border-radius: 0;
+    /* width: 700px; */
+}
